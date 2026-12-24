@@ -1,5 +1,5 @@
 /*
- * Swipe Back & Forward — content script
+ * Tab Overflow Side Swipe — content script
  *
  * Runs in every frame of every page. A two-finger trackpad swipe reaches the
  * page as a stream of `wheel` events. When a mostly-sideways swipe cannot be
@@ -281,7 +281,7 @@
     if (!ui) {
       try {
         const host = document.createElement('div');
-        host.setAttribute('data-swipe-back-forward', '');
+        host.setAttribute('data-tab-overflow-side-swipe', '');
         host.style.cssText = HOST_STYLE;
         const shadow = host.attachShadow({ mode: 'closed' });
         const sheet = new CSSStyleSheet();

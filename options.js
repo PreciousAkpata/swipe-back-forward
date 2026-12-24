@@ -1,4 +1,4 @@
-/* Swipe Back & Forward — settings page (used both as the toolbar popup and the options page) */
+/* Tab Overflow Side Swipe — settings page (used both as the toolbar popup and the options page) */
 
 const DEFAULTS = { enabled: true, threshold: 300, invert: false, showIndicator: true, disabledSites: [] };
 const $ = id => document.getElementById(id);

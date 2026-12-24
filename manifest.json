@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Swipe Back & Forward",
+  "name": "Tab Overflow Side Swipe",
   "version": "1.0.0",
   "description": "Brings back the two-finger touchpad swipe to go back and forward through your browsing history.",
   "minimum_chrome_version": "102",
@@ -18,7 +18,7 @@
     }
   ],
   "action": {
-    "default_title": "Swipe Back & Forward",
+    "default_title": "Tab Overflow Side Swipe",
     "default_popup": "options.html",
     "default_icon": {
       "16": "icons/icon16.png",

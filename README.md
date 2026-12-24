@@ -1,4 +1,4 @@
-# Swipe Back & Forward
+# Tab Overflow Side Swipe
 
 A small Chrome extension that brings back the two-finger touchpad swipe for
 going **back** and **forward** through your history, the "overscroll history
