@@ -78,9 +78,22 @@ async function detectActiveTab() {
     const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
     if (tab && tab.url && /^https?:/i.test(tab.url)) activeHost = new URL(tab.url).hostname.toLowerCase();
   } catch (err) {
-    // No tab access here (for example when embedded in chrome://extensions); the button stays hidden.
+    // No tab access here (for example when embedded in the browser's extensions page); the button stays hidden.
   }
 }
+
+// The wording that depends on the browser comes from browser.js, which differs between the
+// Chrome, Brave and Opera GX builds. Without it the footer just keeps its generic sentence.
+function renderBrowserNotes() {
+  const profile = (typeof BROWSER === 'object' && BROWSER) || {};
+  if (profile.restricted) $('restrictedNote').textContent = profile.restricted;
+  if (profile.tip) {
+    $('browserTip').textContent = profile.tip;
+    $('browserTip').hidden = false;
+  }
+}
+
+renderBrowserNotes();
 
 $('enabled').addEventListener('change', e => save({ enabled: e.target.checked }));
 $('invert').addEventListener('change', e => save({ invert: e.target.checked }));

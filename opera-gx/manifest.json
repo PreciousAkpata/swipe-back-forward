@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Tab Overflow Side Swipe",
-  "version": "1.0.0",
-  "description": "Brings back the two-finger touchpad swipe to go back and forward through your browsing history.",
+  "version": "1.1.0",
+  "description": "Brings back the two-finger touchpad swipe to go back and forward through your browsing history. Opera GX build.",
   "minimum_chrome_version": "102",
   "permissions": ["storage", "activeTab"],
   "background": {

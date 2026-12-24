@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tab Overflow Side Swipe</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" width="24" height="24" alt="">
+    <h1>Tab Overflow Side Swipe</h1>
+    <label class="switch" title="Turn the gesture on or off everywhere">
+      <input type="checkbox" id="enabled">
+      <span class="track"><span class="thumb"></span></span>
+    </label>
+  </header>
+
+  <main>
+    <section>
+      <div class="label-row">
+        <label for="threshold">Swipe distance</label>
+        <span id="thresholdValue" class="value"></span>
+      </div>
+      <input type="range" id="threshold" min="100" max="800" step="10">
+      <div class="hint-row"><span>Quick flick</span><span>Long swipe</span></div>
+    </section>
+
+    <section class="checks">
+      <label class="check"><input type="checkbox" id="invert"> <span>Swap back and forward (if they feel reversed)</span></label>
+      <label class="check"><input type="checkbox" id="showIndicator"> <span>Show the arrow while swiping</span></label>
+    </section>
+
+    <section>
+      <div class="label-row">
+        <h2>Turned off on these sites</h2>
+      </div>
+      <button id="toggleSite" class="site-toggle" hidden></button>
+      <form id="addSiteForm" autocomplete="off">
+        <input id="siteInput" type="text" placeholder="example.com" spellcheck="false">
+        <button type="submit">Add</button>
+      </form>
+      <p id="siteEmpty" class="muted">None yet. Subdomains of a listed site are included.</p>
+      <ul id="siteList"></ul>
+    </section>
+  </main>
+
+  <footer class="muted">
+    <p>Swipe two fingers left or right on a page that cannot scroll sideways. <span id="restrictedNote"></span></p>
+    <p id="browserTip" hidden></p>
+  </footer>
+
+  <script src="browser.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
