@@ -1,5 +1,5 @@
 /*
- * Swipe Back & Forward — background service worker
+ * Tab Overflow Side Swipe — background service worker
  *
  * The content script in each frame detects the swipe; this worker performs the
  * actual history navigation for the tab and relays messages from iframes to the
