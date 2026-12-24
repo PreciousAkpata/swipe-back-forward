@@ -45,10 +45,11 @@
   </main>
 
   <footer class="muted">
-    Swipe two fingers left or right on a page that cannot scroll sideways. Chrome does not let extensions run on
-    its own pages (chrome://…), the Web Store, or the PDF viewer, so the gesture will not work there.
+    <p>Swipe two fingers left or right on a page that cannot scroll sideways. <span id="restrictedNote"></span></p>
+    <p id="browserTip" hidden></p>
   </footer>
 
+  <script src="browser.js"></script>
   <script src="options.js"></script>
 </body>
 </html>
